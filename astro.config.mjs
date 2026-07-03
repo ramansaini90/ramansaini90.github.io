@@ -1,6 +1,5 @@
 // @ts-check
 
-import mdx from '@astrojs/mdx';
 import sitemap from '@astrojs/sitemap';
 import { defineConfig } from 'astro/config';
 
@@ -9,5 +8,5 @@ import react from '@astrojs/react';
 // https://astro.build/config
 export default defineConfig({
   site: 'https://ramansaini90.github.io',
-  integrations: [mdx(), sitemap(), react()],
+  integrations: [sitemap(), react()],
 });
